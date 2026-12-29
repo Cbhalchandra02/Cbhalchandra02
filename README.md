@@ -22,6 +22,3 @@ I work across high-performance computing, Linux/GPU systems engineering, and qua
 - LinkedIn: https://www.linkedin.com/in/bhalchandra-chaudhari-0bc0/
 - Email: bhalchandrachaudhari178@gmail.com
 - GitHub: https://github.com/Cbhalchandra02
-
----
-*The interactive portfolio website is in the `terminal-portfolio/` directory. Enable GitHub Pages from that directory or move its `index.html` to the root of a dedicated Pages repository.*
